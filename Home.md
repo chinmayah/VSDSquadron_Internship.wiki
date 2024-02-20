@@ -30,7 +30,7 @@ BOARD SPECIFICATIONS:
 
 This repo is intended to document the weekly progress.
 
-### The first online meet was held on 16th of Feb 2024 @6PM
+### First online meet- 16th Feb 2024 @6PM
 
 <details>
     <summary> TASK 1 </summary>
